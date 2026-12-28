@@ -1,16 +1,12 @@
 {
-  "verzija": "1.2.9",
-  "adresa": "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.9/STUDIO-PROJECTS-1.2.9.zip",
+  "verzija": "1.2.10",
+  "adresa": "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.10/STUDIO-PROJECTS-1.2.10.zip",
   "novo": {
     "sr": [
-      "Kad postoji novija verzija, aplikacija to javi čim je otvoriš",
-      "Zelena oznaka ZAVRŠENO na slici završenog projekta",
-      "Beleška se pročita čim pređeš mišem preko oblačića"
+      "Provera nove verzije iz menija otvara samo mali prozor sa odgovorom"
     ],
     "en": [
-      "The app tells you about a newer version as soon as you open it",
-      "A green FINISHED mark on the picture of a finished project",
-      "Point at the note bubble to read the note right away"
+      "Checking for a new version from the menu opens just a small window with the answer"
     ]
   }
 }
