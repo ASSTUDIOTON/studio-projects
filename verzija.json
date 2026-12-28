@@ -1,20 +1,18 @@
 {
-  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.14/STUDIO-PROJECTS-1.2.14.zip",
+  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.15/STUDIO-PROJECTS-1.2.15.zip",
   "novo" : {
     "en" : [
-      "A long note extends below the project picture by itself, so you can read all of it without a click",
-      "Delete a note with the “Delete” button, and “Undo” brings it back if that was a mistake"
+      "Notes, stages and marks are also kept on the project disk, so they survive a Time Machine restore"
     ],
     "sr" : [
-      "Duga beleška se sama produži ispod slike projekta, pa se pročita cela, bez klika",
-      "Beleška se briše dugmetom „Obriši“, a „Vrati“ je vraća ako pogrešiš"
+      "Beleške, faze i oznake se čuvaju i na disku sa projektima, pa ostaju i kad vratiš Time Machine"
     ]
   },
   "paket" : {
-    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.14/STUDIO-PROJECTS-1.2.14-azuriranje.zip",
-    "potpis" : "yZy8vGDAYpNg8PjZwpctLX6m3KqjrTaqJaTfo2Q0KI9M+lcJQREO0uYD92PFD629QKYDg7tUAtvuHwKzTt5+Ag==",
-    "sha256" : "90303148fcd6ae7229cd2f91c1508493918220d446398ca1758480ed20da7be6",
-    "velicina" : 4998574
+    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.15/STUDIO-PROJECTS-1.2.15-azuriranje.zip",
+    "potpis" : "vd9pZ7YsKqQ/2r2z4i0eWC99dc1Ls5M+er9EfHoSebs1YxqXb8asf25pC8enBtELaaBR2eXjYWDdTiR1jNkmAA==",
+    "sha256" : "0531f39c82649d0ab8420e215367924ba2a515c7eb9558922a9b937683649fe5",
+    "velicina" : 5055507
   },
-  "verzija" : "1.2.14"
+  "verzija" : "1.2.15"
 }
