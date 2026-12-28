@@ -1,18 +1,20 @@
 {
-  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.12/STUDIO-PROJECTS-1.2.12.zip",
+  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.13/STUDIO-PROJECTS-1.2.13.zip",
   "novo" : {
     "en" : [
-      "Point at the note bubble and the note appears across the whole project picture"
+      "The note on the project picture is calmer, with a thin orange line and no blur",
+      "Optional large text in notes: gear, then View"
     ],
     "sr" : [
-      "Beleška se ispiše preko cele slike projekta kad pređeš mišem preko oblačića"
+      "Beleška na slici projekta je mirnija, sa tankom narandžastom crtom i bez zamućenja",
+      "Velika slova u beleškama po izboru: zupčanik, pa Prikaz"
     ]
   },
   "paket" : {
-    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.12/STUDIO-PROJECTS-1.2.12-azuriranje.zip",
-    "potpis" : "0123/pQc017ZcOZuxNI6Y2wD51qOYnnng6EWpnPu8so093Wq7dEgYmmkt8H6YqWeQXir44z0MOY4sdq5TJ6IAw==",
-    "sha256" : "5aee1a923957b02d8a21259dd74b50542a00174013eb93722fcc36a3fc53a27a",
-    "velicina" : 4948994
+    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.13/STUDIO-PROJECTS-1.2.13-azuriranje.zip",
+    "potpis" : "TNZk5AziUvE69Lj2J+QO/AO+sqYLSiP+o2CQwgRFkRyqxUbiKPmw9S8l0rmdOGnPJB+xWPmlBh8kO5ZgPj56BQ==",
+    "sha256" : "62926f2df715c232fb1f2cbaeac3635f34b5eedcd25bf03f4176ad9ae8212d54",
+    "velicina" : 4948917
   },
-  "verzija" : "1.2.12"
+  "verzija" : "1.2.13"
 }
