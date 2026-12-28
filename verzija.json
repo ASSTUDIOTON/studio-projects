@@ -2,17 +2,19 @@
   "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.14/STUDIO-PROJECTS-1.2.14.zip",
   "novo" : {
     "en" : [
-      "A long note extends below the project picture by itself, so you can read all of it without a click"
+      "A long note extends below the project picture by itself, so you can read all of it without a click",
+      "Delete a note with the “Delete” button, and “Undo” brings it back if that was a mistake"
     ],
     "sr" : [
-      "Duga beleška se sama produži ispod slike projekta, pa se pročita cela, bez klika"
+      "Duga beleška se sama produži ispod slike projekta, pa se pročita cela, bez klika",
+      "Beleška se briše dugmetom „Obriši“, a „Vrati“ je vraća ako pogrešiš"
     ]
   },
   "paket" : {
     "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.14/STUDIO-PROJECTS-1.2.14-azuriranje.zip",
-    "potpis" : "Qq6a4RQZtgWBiNt8t2Z2bRmXhtT450jQD+0KzYVLOFvq7lcsWB3n+DlROQCHSRHWhpn2N5m/kTmEYYHqR0JfAw==",
-    "sha256" : "2b0cc2eff806521aa266b761321787d2ca046f4316b770ceaad4c2f17eaac3a3",
-    "velicina" : 4979242
+    "potpis" : "yZy8vGDAYpNg8PjZwpctLX6m3KqjrTaqJaTfo2Q0KI9M+lcJQREO0uYD92PFD629QKYDg7tUAtvuHwKzTt5+Ag==",
+    "sha256" : "90303148fcd6ae7229cd2f91c1508493918220d446398ca1758480ed20da7be6",
+    "velicina" : 4998574
   },
   "verzija" : "1.2.14"
 }
