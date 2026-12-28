@@ -1,18 +1,18 @@
 {
-  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.15/STUDIO-PROJECTS-1.2.15.zip",
+  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.16/STUDIO-PROJECTS-1.2.16.zip",
   "novo" : {
     "en" : [
-      "Notes, stages and marks are also kept on the project disk, so they survive a Time Machine restore"
+      "Registration with a file: double-click the file from the email, no serial number to type"
     ],
     "sr" : [
-      "Beleške, faze i oznake se čuvaju i na disku sa projektima, pa ostaju i kad vratiš Time Machine"
+      "Registracija fajlom: dvaput klikni na fajl iz mejla, bez kucanja serijskog broja"
     ]
   },
   "paket" : {
-    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.15/STUDIO-PROJECTS-1.2.15-azuriranje.zip",
-    "potpis" : "vd9pZ7YsKqQ/2r2z4i0eWC99dc1Ls5M+er9EfHoSebs1YxqXb8asf25pC8enBtELaaBR2eXjYWDdTiR1jNkmAA==",
-    "sha256" : "0531f39c82649d0ab8420e215367924ba2a515c7eb9558922a9b937683649fe5",
-    "velicina" : 5055507
+    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.16/STUDIO-PROJECTS-1.2.16-azuriranje.zip",
+    "potpis" : "cIO4UX9rSW6KEaLCfUaVpOb9FA0wqhVtUAjQylRgC/Aks7LSaqQ24q3jxpmZ38//+3vpD2bomuP9KAHJDuaqDg==",
+    "sha256" : "c4455d09b63e32c2771fe0083d0d0717f8c8cece3de42674d64b6971189e27f4",
+    "velicina" : 5093615
   },
-  "verzija" : "1.2.15"
+  "verzija" : "1.2.16"
 }
