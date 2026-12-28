@@ -1,20 +1,18 @@
 {
-  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.11/STUDIO-PROJECTS-1.2.11.zip",
+  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.12/STUDIO-PROJECTS-1.2.12.zip",
   "novo" : {
     "en" : [
-      "From this version on, the app updates in one click",
-      "Install this version yourself one last time"
+      "Point at the note bubble and the note appears across the whole project picture"
     ],
     "sr" : [
-      "Od ove verzije se aplikacija ažurira na jedan klik",
-      "Ovu verziju još jednom instaliraj ručno"
+      "Beleška se ispiše preko cele slike projekta kad pređeš mišem preko oblačića"
     ]
   },
   "paket" : {
-    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.11/STUDIO-PROJECTS-1.2.11-azuriranje.zip",
-    "potpis" : "rFxUcf+K8kd87UodPKkjLLqYzIcZQgwHo8fwlPx44qt9YbyAbATIMHpCEpYkPqGOEPFfURcKHIkG0y8a02+/AQ==",
-    "sha256" : "c6a0beb661ccdfd970e258375bb7488ddb6e8b876896b70dca99831d10275683",
-    "velicina" : 4926450
+    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.12/STUDIO-PROJECTS-1.2.12-azuriranje.zip",
+    "potpis" : "0123/pQc017ZcOZuxNI6Y2wD51qOYnnng6EWpnPu8so093Wq7dEgYmmkt8H6YqWeQXir44z0MOY4sdq5TJ6IAw==",
+    "sha256" : "5aee1a923957b02d8a21259dd74b50542a00174013eb93722fcc36a3fc53a27a",
+    "velicina" : 4948994
   },
-  "verzija" : "1.2.11"
+  "verzija" : "1.2.12"
 }
