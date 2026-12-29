@@ -1,18 +1,24 @@
 {
-  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.20/STUDIO-PROJECTS-1.2.20.zip",
+  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.21/STUDIO-PROJECTS-1.2.21.zip",
   "novo" : {
     "en" : [
-      "The services cloud is off-white with a dark blue wave, easier to see"
+      "The services panel closes when you click outside it, and its cloud is now next to A/B",
+      "Mix versions and Reference open low, right above the player",
+      "Zoom in the editor with a click, on − and +",
+      "A PayPal button in About, to support development"
     ],
     "sr" : [
-      "Oblak za servise je prljavo beo, sa tamnoplavim talasom, da se bolje vidi"
+      "Tabla sa servisima se zatvara klikom sa strane, a oblak je sada pored A/B",
+      "Verzije miksa i Referenca se otvaraju nisko, odmah iznad plejera",
+      "Zum u editoru i klikom, na − i +",
+      "PayPal dugme u „O aplikaciji“, za podršku razvoju"
     ]
   },
   "paket" : {
-    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.20/STUDIO-PROJECTS-1.2.20-azuriranje.zip",
-    "potpis" : "QtT1PHRKKU6u9aeH+hrWbEeDIXPJ/jugIw9IruIt9JQXUCIM7ce1QrOZ0+gVg+B2nfscI39E1flW0es0m0fRAA==",
-    "sha256" : "f56911936f98da0eaf6976907375996085fea385e81d4fa8c065e82fb1d57233",
-    "velicina" : 5942149
+    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.21/STUDIO-PROJECTS-1.2.21-azuriranje.zip",
+    "potpis" : "YrbTAOHQd+T/u/p2FuaexYQ02UYcyOWVj8tssAvJg1a2H2U12Lk4BCLu9mR8eu0YHwjAQ8CksyQKMyusw7P5CA==",
+    "sha256" : "c26e2bac0ef714392d42411a049bf90215bf824aa790e262582590a41db5774f",
+    "velicina" : 5974080
   },
-  "verzija" : "1.2.20"
+  "verzija" : "1.2.21"
 }
