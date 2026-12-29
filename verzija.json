@@ -1,28 +1,45 @@
 {
-  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.24/STUDIO-PROJECTS-1.2.24.zip",
+  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.25/STUDIO-PROJECTS-1.2.25.zip",
   "novo" : {
     "en" : [
-      "EQ suggestion in Reference: see and hear what to change on the master to get closer to a song you like",
-      "Adjust the EQ yourself: drag bands, double-click to add, right-click for the type, with Mid and Side",
-      "Save the EQ to the note as a picture with all the numbers, then save or send it",
-      "Compare one part, the average of references or the stereo width, and use any file as your mix",
-      "Switch mix versions inside Reference, now with A and B tiles"
+      "The project picture shows the stage name (EDITING, MIXING, RECORDING…) instead of an icon",
+      "In Reference, one pulsing icon switches from the whole song to a part of it",
+      "Two circles for stereo and one for mono, next to the Stereo tab",
+      "Names are easier to read when you have four or five references"
     ],
     "sr" : [
-      "EQ predlog u referenci: vidiš i odmah čuješ šta da promeniš na masteru da se približiš pesmi koju voliš",
-      "EQ podešavaš i sam: povlačiš bendove, dvoklik dodaje, desni klik bira tip, uz Mid i Side",
-      "EQ se čuva u belešku kao slika sa svim brojevima, koju možeš da sačuvaš ili pošalješ",
-      "Poredi samo deo pesme, prosek referenci ili širinu stereo slike, a tvoj miks može da bude bilo koji snimak",
-      "Verziju miksa menjaš i u referenci, a umesto natpisa su pločice A i B"
+      "Na slici projekta piše ime faze (EDIT, MIKS, SNIMANJE…) umesto ikone",
+      "U referenci jedna ikona koja pulsira prelazi sa cele pesme na samo jedan deo",
+      "Dva kruga za stereo i jedan za mono, pored kartice Stereo",
+      "Imena se lakše čitaju kad imaš četiri ili pet referenci"
     ]
   },
   "paket" : {
-    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.24/STUDIO-PROJECTS-1.2.24-azuriranje.zip",
-    "potpis" : "39fRIw3TmDsX1nuGw1HyCOUPDLp+jWSz+g61N216HURiWuXBf9WGjepRs/5+oC7R5bgMXXsd/7jRryLw1VWPDw==",
-    "sha256" : "828299c01b0dfee05bc23cc463aee039140a14986dca651c2c20844a0d1656c4",
-    "velicina" : 6972120
+    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.25/STUDIO-PROJECTS-1.2.25-azuriranje.zip",
+    "potpis" : "CMwoO6H+oG894gyxI+qnnk5kQs1KqYUEc3tKb2yOxuszA4IYkFrSyl8/Y3EVayDDjuFvEbBFXNW5c4LlbFVWBQ==",
+    "sha256" : "7cee5feb869e2ae32c54ed4a684aece55fffe60cebac285227d39bf78742f30c",
+    "velicina" : 7022384
   },
   "ranije" : [
+    {
+      "novo" : {
+        "en" : [
+          "EQ suggestion in Reference: see and hear what to change on the master to get closer to a song you like",
+          "Adjust the EQ yourself: drag bands, double-click to add, right-click for the type, with Mid and Side",
+          "Save the EQ to the note as a picture with all the numbers, then save or send it",
+          "Compare one part, the average of references or the stereo width, and use any file as your mix",
+          "Switch mix versions inside Reference, now with A and B tiles"
+        ],
+        "sr" : [
+          "EQ predlog u referenci: vidiš i odmah čuješ šta da promeniš na masteru da se približiš pesmi koju voliš",
+          "EQ podešavaš i sam: povlačiš bendove, dvoklik dodaje, desni klik bira tip, uz Mid i Side",
+          "EQ se čuva u belešku kao slika sa svim brojevima, koju možeš da sačuvaš ili pošalješ",
+          "Poredi samo deo pesme, prosek referenci ili širinu stereo slike, a tvoj miks može da bude bilo koji snimak",
+          "Verziju miksa menjaš i u referenci, a umesto natpisa su pločice A i B"
+        ]
+      },
+      "verzija" : "1.2.24"
+    },
     {
       "novo" : {
         "en" : [
@@ -56,5 +73,5 @@
       "verzija" : "1.2.21"
     }
   ],
-  "verzija" : "1.2.24"
+  "verzija" : "1.2.25"
 }
