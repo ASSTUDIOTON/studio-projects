@@ -1,18 +1,24 @@
 {
-  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.17/STUDIO-PROJECTS-1.2.17.zip",
+  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.18/STUDIO-PROJECTS-1.2.18.zip",
   "novo" : {
     "en" : [
-      "A “Check for updates” button in the About window"
+      "Reference: compare your mix with a song you like, equally loud",
+      "How much Spotify, YouTube, Apple Music and others will turn your song down, and how it will sound there",
+      "“Matched”: all mix versions equally loud",
+      "The same, normal text size everywhere"
     ],
     "sr" : [
-      "Dugme „Proveri ažuriranje“ u prozoru O aplikaciji"
+      "Referenca: uporedi svoj miks sa pesmom koju voliš, na istoj jačini",
+      "Koliko će pesmu stišati Spotify, YouTube, Apple Music i drugi, i kako će tamo zvučati",
+      "„Izjednačeno“: sve verzije miksa jednako glasno",
+      "Ista, normalna veličina slova svuda"
     ]
   },
   "paket" : {
-    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.17/STUDIO-PROJECTS-1.2.17-azuriranje.zip",
-    "potpis" : "PhBtlA/mK66lindavgIT1YS05MYQVoKAJ3CRBZ7XGbbzScitsMb69MorIOGPLHKoTzryj5cNxdfgnglazeeSBA==",
-    "sha256" : "c44c05234743641e7de3d1d384bbe8706b45f16afc58ff7e307071e203655b7a",
-    "velicina" : 5095907
+    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.18/STUDIO-PROJECTS-1.2.18-azuriranje.zip",
+    "potpis" : "AmvcfOALj7KOh+evRnvI1kIU109UtZ9hxQu8l77Lso4LHoSX7rlczoBIimj1P9b1n9lhDmjolMJB0B3IrOh5AQ==",
+    "sha256" : "eb291803b736472eadda4fe90a264266edcc57d63ce4fdf03c15ff61812bcb09",
+    "velicina" : 5855828
   },
-  "verzija" : "1.2.17"
+  "verzija" : "1.2.18"
 }
