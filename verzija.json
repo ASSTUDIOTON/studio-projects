@@ -1,26 +1,43 @@
 {
-  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.25/STUDIO-PROJECTS-1.2.25.zip",
+  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.26/STUDIO-PROJECTS-1.2.26.zip",
   "novo" : {
     "en" : [
-      "The project picture shows the stage name (EDITING, MIXING, RECORDING…) instead of an icon",
-      "In Reference, one pulsing icon switches from the whole song to a part of it",
-      "Two circles for stereo and one for mono, next to the Stereo tab",
-      "Names are easier to read when you have four or five references"
+      "Select several projects at once (Cmd-click, Shift-click or the check mark button) and set a stage or Finished with one click",
+      "Cmd+Z undoes changes across the whole app, and Cmd+Shift+Z redoes them",
+      "In Reference, a dashed outline shows the loudest parts of the song, and a click loops that part",
+      "The services panel shows only icons, with the name under the mouse"
     ],
     "sr" : [
-      "Na slici projekta piše ime faze (EDIT, MIKS, SNIMANJE…) umesto ikone",
-      "U referenci jedna ikona koja pulsira prelazi sa cele pesme na samo jedan deo",
-      "Dva kruga za stereo i jedan za mono, pored kartice Stereo",
-      "Imena se lakše čitaju kad imaš četiri ili pet referenci"
+      "Izaberi više projekata odjednom (Cmd+klik, Shift+klik ili dugme sa kvačicom) i stavi im fazu ili Završeno jednim klikom",
+      "Cmd+Z vraća izmene u celoj aplikaciji, a Cmd+Shift+Z ih ponavlja",
+      "U referenci isprekidan okvir pokazuje najglasnije delove pesme, a klik pušta taj deo u krug",
+      "Tabla sa servisima ima samo ikone, a ime servisa piše pod mišem"
     ]
   },
   "paket" : {
-    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.25/STUDIO-PROJECTS-1.2.25-azuriranje.zip",
-    "potpis" : "CMwoO6H+oG894gyxI+qnnk5kQs1KqYUEc3tKb2yOxuszA4IYkFrSyl8/Y3EVayDDjuFvEbBFXNW5c4LlbFVWBQ==",
-    "sha256" : "7cee5feb869e2ae32c54ed4a684aece55fffe60cebac285227d39bf78742f30c",
-    "velicina" : 7022384
+    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.26/STUDIO-PROJECTS-1.2.26-azuriranje.zip",
+    "potpis" : "Zylwgi5JshVQVpWLZ5hUNzVVhbMT8e7fLU+hV8DRlsNl3FDDguUTtih9p6XGJFU059juNIDcNp+d6DC8oL3bDg==",
+    "sha256" : "efebae9aaf17e538905b63ba4edfb0d437bfa9b34054b04754829c8d62f45611",
+    "velicina" : 7238071
   },
   "ranije" : [
+    {
+      "novo" : {
+        "en" : [
+          "The project picture shows the stage name (EDITING, MIXING, RECORDING…) instead of an icon",
+          "In Reference, one pulsing icon switches from the whole song to a part of it",
+          "Two circles for stereo and one for mono, next to the Stereo tab",
+          "Names are easier to read when you have four or five references"
+        ],
+        "sr" : [
+          "Na slici projekta piše ime faze (EDIT, MIKS, SNIMANJE…) umesto ikone",
+          "U referenci jedna ikona koja pulsira prelazi sa cele pesme na samo jedan deo",
+          "Dva kruga za stereo i jedan za mono, pored kartice Stereo",
+          "Imena se lakše čitaju kad imaš četiri ili pet referenci"
+        ]
+      },
+      "verzija" : "1.2.25"
+    },
     {
       "novo" : {
         "en" : [
@@ -73,5 +90,5 @@
       "verzija" : "1.2.21"
     }
   ],
-  "verzija" : "1.2.25"
+  "verzija" : "1.2.26"
 }
