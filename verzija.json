@@ -1,24 +1,43 @@
 {
-  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.23/STUDIO-PROJECTS-1.2.23.zip",
+  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.24/STUDIO-PROJECTS-1.2.24.zip",
   "novo" : {
     "en" : [
-      "Clicking A/B shrinks the window to the reference and the player, and ESC or X brings your projects back",
-      "Move the zoomed waveform in the editor with the mouse, using the blue bar below it",
-      "If you skip a version, the update notice shows the changes from every version you missed"
+      "EQ suggestion in Reference: see and hear what to change on the master to get closer to a song you like",
+      "Adjust the EQ yourself: drag bands, double-click to add, right-click for the type, with Mid and Side",
+      "Save the EQ to the note as a picture with all the numbers, then save or send it",
+      "Compare one part, the average of references or the stereo width, and use any file as your mix",
+      "Switch mix versions inside Reference, now with A and B tiles"
     ],
     "sr" : [
-      "Klik na A/B smanji prozor na samu referencu i plejer, a ESC ili X vraća projekte",
-      "Uvećan talas u editoru pomeraš mišem, plavom trakom ispod njega",
-      "Ko preskoči neku verziju, u obaveštenju vidi izmene iz svih koje nema"
+      "EQ predlog u referenci: vidiš i odmah čuješ šta da promeniš na masteru da se približiš pesmi koju voliš",
+      "EQ podešavaš i sam: povlačiš bendove, dvoklik dodaje, desni klik bira tip, uz Mid i Side",
+      "EQ se čuva u belešku kao slika sa svim brojevima, koju možeš da sačuvaš ili pošalješ",
+      "Poredi samo deo pesme, prosek referenci ili širinu stereo slike, a tvoj miks može da bude bilo koji snimak",
+      "Verziju miksa menjaš i u referenci, a umesto natpisa su pločice A i B"
     ]
   },
   "paket" : {
-    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.23/STUDIO-PROJECTS-1.2.23-azuriranje.zip",
-    "potpis" : "ZbFSg3D4vLl0gPhAghUhdChGuloJD5+SrZE3463eOrID9W+Lo+vggZm+B8jb2pdpln7LSFQD4Vvs/WJeIA1jAw==",
-    "sha256" : "056dc976803a1087019f04c3fe4a1a62234db1004410d32f01dbb7e925fb3149",
-    "velicina" : 6096722
+    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.24/STUDIO-PROJECTS-1.2.24-azuriranje.zip",
+    "potpis" : "39fRIw3TmDsX1nuGw1HyCOUPDLp+jWSz+g61N216HURiWuXBf9WGjepRs/5+oC7R5bgMXXsd/7jRryLw1VWPDw==",
+    "sha256" : "828299c01b0dfee05bc23cc463aee039140a14986dca651c2c20844a0d1656c4",
+    "velicina" : 6972120
   },
   "ranije" : [
+    {
+      "novo" : {
+        "en" : [
+          "Clicking A/B shrinks the window to the reference and the player, and ESC or X brings your projects back",
+          "Move the zoomed waveform in the editor with the mouse, using the blue bar below it",
+          "If you skip a version, the update notice shows the changes from every version you missed"
+        ],
+        "sr" : [
+          "Klik na A/B smanji prozor na samu referencu i plejer, a ESC ili X vraća projekte",
+          "Uvećan talas u editoru pomeraš mišem, plavom trakom ispod njega",
+          "Ko preskoči neku verziju, u obaveštenju vidi izmene iz svih koje nema"
+        ]
+      },
+      "verzija" : "1.2.23"
+    },
     {
       "novo" : {
         "en" : [
@@ -37,5 +56,5 @@
       "verzija" : "1.2.21"
     }
   ],
-  "verzija" : "1.2.23"
+  "verzija" : "1.2.24"
 }
