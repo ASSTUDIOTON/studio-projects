@@ -1,24 +1,41 @@
 {
-  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.21/STUDIO-PROJECTS-1.2.21.zip",
+  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.23/STUDIO-PROJECTS-1.2.23.zip",
   "novo" : {
     "en" : [
-      "The services panel closes when you click outside it, and its cloud is now next to A/B",
-      "Mix versions and Reference open low, right above the player",
-      "Zoom in the editor with a click, on − and +",
-      "A PayPal button in About, to support development"
+      "Clicking A/B shrinks the window to the reference and the player, and ESC or X brings your projects back",
+      "Move the zoomed waveform in the editor with the mouse, using the blue bar below it",
+      "If you skip a version, the update notice shows the changes from every version you missed"
     ],
     "sr" : [
-      "Tabla sa servisima se zatvara klikom sa strane, a oblak je sada pored A/B",
-      "Verzije miksa i Referenca se otvaraju nisko, odmah iznad plejera",
-      "Zum u editoru i klikom, na − i +",
-      "PayPal dugme u „O aplikaciji“, za podršku razvoju"
+      "Klik na A/B smanji prozor na samu referencu i plejer, a ESC ili X vraća projekte",
+      "Uvećan talas u editoru pomeraš mišem, plavom trakom ispod njega",
+      "Ko preskoči neku verziju, u obaveštenju vidi izmene iz svih koje nema"
     ]
   },
   "paket" : {
-    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.21/STUDIO-PROJECTS-1.2.21-azuriranje.zip",
-    "potpis" : "YrbTAOHQd+T/u/p2FuaexYQ02UYcyOWVj8tssAvJg1a2H2U12Lk4BCLu9mR8eu0YHwjAQ8CksyQKMyusw7P5CA==",
-    "sha256" : "c26e2bac0ef714392d42411a049bf90215bf824aa790e262582590a41db5774f",
-    "velicina" : 5974080
+    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.23/STUDIO-PROJECTS-1.2.23-azuriranje.zip",
+    "potpis" : "ZbFSg3D4vLl0gPhAghUhdChGuloJD5+SrZE3463eOrID9W+Lo+vggZm+B8jb2pdpln7LSFQD4Vvs/WJeIA1jAw==",
+    "sha256" : "056dc976803a1087019f04c3fe4a1a62234db1004410d32f01dbb7e925fb3149",
+    "velicina" : 6096722
   },
-  "verzija" : "1.2.21"
+  "ranije" : [
+    {
+      "novo" : {
+        "en" : [
+          "The services panel closes when you click outside it, and its cloud is now next to A/B",
+          "Mix versions and Reference open low, right above the player",
+          "Zoom in the editor with a click, on − and +",
+          "A PayPal button in About, to support development"
+        ],
+        "sr" : [
+          "Tabla sa servisima se zatvara klikom sa strane, a oblak je sada pored A/B",
+          "Verzije miksa i Referenca se otvaraju nisko, odmah iznad plejera",
+          "Zum u editoru i klikom, na − i +",
+          "PayPal dugme u „O aplikaciji“, za podršku razvoju"
+        ]
+      },
+      "verzija" : "1.2.21"
+    }
+  ],
+  "verzija" : "1.2.23"
 }
