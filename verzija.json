@@ -1,24 +1,22 @@
 {
-  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.18/STUDIO-PROJECTS-1.2.18.zip",
+  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.19/STUDIO-PROJECTS-1.2.19.zip",
   "novo" : {
     "en" : [
-      "Reference: compare your mix with a song you like, equally loud",
-      "How much Spotify, YouTube, Apple Music and others will turn your song down, and how it will sound there",
-      "“Matched”: all mix versions equally loud",
-      "The same, normal text size everywhere"
+      "Fixed: clicking Spotify, YouTube and the other services now works",
+      "Up to 5 references: drop songs into the window, click to choose, x removes from the list",
+      "The services cloud now uses the blue of the app"
     ],
     "sr" : [
-      "Referenca: uporedi svoj miks sa pesmom koju voliš, na istoj jačini",
-      "Koliko će pesmu stišati Spotify, YouTube, Apple Music i drugi, i kako će tamo zvučati",
-      "„Izjednačeno“: sve verzije miksa jednako glasno",
-      "Ista, normalna veličina slova svuda"
+      "Ispravljeno: klik na Spotify, YouTube i ostale servise sada radi",
+      "Do 5 referenci: prevuci pesme u prozor, klikom biraš, a x sklanja sa spiska",
+      "Oblak za servise je u plavoj boji aplikacije"
     ]
   },
   "paket" : {
-    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.18/STUDIO-PROJECTS-1.2.18-azuriranje.zip",
-    "potpis" : "AmvcfOALj7KOh+evRnvI1kIU109UtZ9hxQu8l77Lso4LHoSX7rlczoBIimj1P9b1n9lhDmjolMJB0B3IrOh5AQ==",
-    "sha256" : "eb291803b736472eadda4fe90a264266edcc57d63ce4fdf03c15ff61812bcb09",
-    "velicina" : 5855828
+    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.19/STUDIO-PROJECTS-1.2.19-azuriranje.zip",
+    "potpis" : "aC+sIImuQUrQq15cZwoAAUsSnLElc3/LOArrxsDLhUiFOfpblCFcK/I5lAereJ2Fg3qvGq3O+8r7HlC29X+eCg==",
+    "sha256" : "14c30b704e3118cbb8713779a9e7d6c3bc97d674ec2dec151b770bc51d5efd8d",
+    "velicina" : 5939972
   },
-  "verzija" : "1.2.18"
+  "verzija" : "1.2.19"
 }
