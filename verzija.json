@@ -1,22 +1,18 @@
 {
-  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.19/STUDIO-PROJECTS-1.2.19.zip",
+  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.20/STUDIO-PROJECTS-1.2.20.zip",
   "novo" : {
     "en" : [
-      "Fixed: clicking Spotify, YouTube and the other services now works",
-      "Up to 5 references: drop songs into the window, click to choose, x removes from the list",
-      "The services cloud now uses the blue of the app"
+      "The services cloud is off-white with a dark blue wave, easier to see"
     ],
     "sr" : [
-      "Ispravljeno: klik na Spotify, YouTube i ostale servise sada radi",
-      "Do 5 referenci: prevuci pesme u prozor, klikom biraš, a x sklanja sa spiska",
-      "Oblak za servise je u plavoj boji aplikacije"
+      "Oblak za servise je prljavo beo, sa tamnoplavim talasom, da se bolje vidi"
     ]
   },
   "paket" : {
-    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.19/STUDIO-PROJECTS-1.2.19-azuriranje.zip",
-    "potpis" : "aC+sIImuQUrQq15cZwoAAUsSnLElc3/LOArrxsDLhUiFOfpblCFcK/I5lAereJ2Fg3qvGq3O+8r7HlC29X+eCg==",
-    "sha256" : "14c30b704e3118cbb8713779a9e7d6c3bc97d674ec2dec151b770bc51d5efd8d",
-    "velicina" : 5939972
+    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.20/STUDIO-PROJECTS-1.2.20-azuriranje.zip",
+    "potpis" : "QtT1PHRKKU6u9aeH+hrWbEeDIXPJ/jugIw9IruIt9JQXUCIM7ce1QrOZ0+gVg+B2nfscI39E1flW0es0m0fRAA==",
+    "sha256" : "f56911936f98da0eaf6976907375996085fea385e81d4fa8c065e82fb1d57233",
+    "velicina" : 5942149
   },
-  "verzija" : "1.2.19"
+  "verzija" : "1.2.20"
 }
