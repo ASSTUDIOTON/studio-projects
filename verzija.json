@@ -1,22 +1,35 @@
 {
-  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.7/STUDIO-PROJECTS-1.3.7.zip",
+  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.8/STUDIO-PROJECTS-1.3.8.zip",
   "novo" : {
     "en" : [
-      "Bounce a mix, come back to the app, and it finds the new mix by itself, even when it replaced the old file",
-      "While a song plays, “New mix” appears above the player: click to hear it from the same place"
+      "Pin a project: click the pin next to the note bubble to keep it among the first, up to 10",
+      "Ableton: one “Project” folder is now one card, showing the main project; the other files are behind the “versions” label"
     ],
     "sr" : [
-      "Uradiš mixdown, vratiš se u aplikaciju, i ona sama prepozna nov miks, i kad je snimljen preko starog",
-      "Dok pesma svira, iznad plejera se pojavi „Nov miks“: klik ga pušta od istog mesta"
+      "Zakači projekat: klikni na pin pored oblačića, i on stoji među prvima, najviše 10",
+      "Ableton: jedan „Project“ folder je sada jedna kartica, sa glavnim projektom; ostali fajlovi su iza oznake „verzije“"
     ]
   },
   "paket" : {
-    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.7/STUDIO-PROJECTS-1.3.7-azuriranje.zip",
-    "potpis" : "Slbf8CuEoRhVhaqdwHO6Md2Y4zqt0RobR1cG1FkHQXl9QctPpCrLeZAWAHVkwVNo59S42m+1SJsgyGtOL/8aCQ==",
-    "sha256" : "15b0d4d4e41afc74f4773759ae1f90feb6bea8a75f73f87877bef8728fe4db6c",
-    "velicina" : 9597712
+    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.8/STUDIO-PROJECTS-1.3.8-azuriranje.zip",
+    "potpis" : "g4hZ54/WafDshEezZEt/ZM9VUH2UKc4p9q3RUsfFBqGaVlhbVlSWqGSw19tWXohzoZ5q3u14qm8BOHde6ifZAA==",
+    "sha256" : "a059f8f9978d981f772fd9d6eb39e72970eb729e0e2a5429bdad1dd120197c11",
+    "velicina" : 9649293
   },
   "ranije" : [
+    {
+      "novo" : {
+        "en" : [
+          "Bounce a mix, come back to the app, and it finds the new mix by itself, even when it replaced the old file",
+          "While a song plays, “New mix” appears above the player: click to hear it from the same place"
+        ],
+        "sr" : [
+          "Uradiš mixdown, vratiš se u aplikaciju, i ona sama prepozna nov miks, i kad je snimljen preko starog",
+          "Dok pesma svira, iznad plejera se pojavi „Nov miks“: klik ga pušta od istog mesta"
+        ]
+      },
+      "verzija" : "1.3.7"
+    },
     {
       "novo" : {
         "en" : [
@@ -211,24 +224,7 @@
         ]
       },
       "verzija" : "1.2.23"
-    },
-    {
-      "novo" : {
-        "en" : [
-          "The services panel closes when you click outside it, and its cloud is now next to A/B",
-          "Mix versions and Reference open low, right above the player",
-          "Zoom in the editor with a click, on − and +",
-          "A PayPal button in About, to support development"
-        ],
-        "sr" : [
-          "Tabla sa servisima se zatvara klikom sa strane, a oblak je sada pored A/B",
-          "Verzije miksa i Referenca se otvaraju nisko, odmah iznad plejera",
-          "Zum u editoru i klikom, na − i +",
-          "PayPal dugme u „O aplikaciji“, za podršku razvoju"
-        ]
-      },
-      "verzija" : "1.2.21"
     }
   ],
-  "verzija" : "1.3.7"
+  "verzija" : "1.3.8"
 }
