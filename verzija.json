@@ -1,20 +1,35 @@
 {
-  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.3/STUDIO-PROJECTS-1.3.3.zip",
+  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.4/STUDIO-PROJECTS-1.3.4.zip",
   "novo" : {
     "en" : [
-      "The EQ picture in a note uses the colors of the chosen theme, including the ones already saved"
+      "An “Analysis” button in the player, scissors and reference: RMS, LUFS, True Peak and more, in large numbers, only when you need them",
+      "Prefer the numbers always on the bar? Settings, Sound",
+      "The scissors always show a full gray-white waveform, so you see exactly where you cut"
     ],
     "sr" : [
-      "Slika EQ-a u belešci ima boje izabrane teme, i one koje su već sačuvane"
+      "Dugme „Analiza“ u plejeru, makazama i referenci: RMS, LUFS, True Peak i ostalo, velikim slovima i tek kad ti zatrebaju",
+      "Ko voli brojeve stalno na traci: Podešavanja, Zvuk, „Stalno u plejeru“",
+      "U makazama je talas uvek pun i sivo-beo, da tačno vidiš gde sečeš"
     ]
   },
   "paket" : {
-    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.3/STUDIO-PROJECTS-1.3.3-azuriranje.zip",
-    "potpis" : "cgDqOdSOPTA7/gNyLBjpgsKWym6IaJS3SaKpdRU8m4mzjAD4pt3ZhLFjT4Xd052ls4CJlbUUwZ97HaaHufEnAQ==",
-    "sha256" : "824401a14800db75917e5ed5cb7a39e166be2e64375277e2c0df39ccba5de210",
-    "velicina" : 7830295
+    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.4/STUDIO-PROJECTS-1.3.4-azuriranje.zip",
+    "potpis" : "5Y7iN4J7KYbIZ17ES9qj5hsBVTiv07iq1/gkmXuDnzanpeXzq74jFbjdnbt4fJSWBNI4jC0dmx9WKHfaXGzVAQ==",
+    "sha256" : "7f1799d0943b6b15a408526ad4954fd52d6dfd16503b782ab34c1cf3b1a1b8bc",
+    "velicina" : 7988753
   },
   "ranije" : [
+    {
+      "novo" : {
+        "en" : [
+          "The EQ picture in a note uses the colors of the chosen theme, including the ones already saved"
+        ],
+        "sr" : [
+          "Slika EQ-a u belešci ima boje izabrane teme, i one koje su već sačuvane"
+        ]
+      },
+      "verzija" : "1.3.3"
+    },
     {
       "novo" : {
         "en" : [
@@ -158,5 +173,5 @@
       "verzija" : "1.2.21"
     }
   ],
-  "verzija" : "1.3.3"
+  "verzija" : "1.3.4"
 }
