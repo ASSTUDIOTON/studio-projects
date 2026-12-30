@@ -1,34 +1,55 @@
 {
-  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.0/STUDIO-PROJECTS-1.3.0.zip",
+  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.1/STUDIO-PROJECTS-1.3.1.zip",
   "novo" : {
     "en" : [
-      "Groups with your own cover, on a shelf above the projects. Projects stay where they are on the disk",
-      "FL Studio support: projects with a picture of the layout, like the other programs",
-      "Click a program icon or a stage number at the top to see only those projects",
-      "Mix versions: shade the chorus and hear the same part from every mix, looped and equally loud, with a seamless change",
-      "A waveform like in a DAW: hold Option and scroll to zoom or resize, with LUFS, True Peak and more below",
-      "Settings in one window, with your own photo or logo at the top",
-      "Reference opens over your blurred projects, and the window no longer shrinks",
-      "New mixer at the top, a Gray theme, a calmer look and a new icon"
+      "Size of the whole app: 75, 100, 125 or 150 %, in Settings, under Appearance",
+      "Stage names are back at the top of the window, with three clearly different looks",
+      "A wider window on first opening, with three rows of projects",
+      "Six faders in the mixer, and bars are now the default waveform",
+      "Theme pictures in Settings match the real colors",
+      "A new gray icon"
     ],
     "sr" : [
-      "Grupe sa svojim coverom, na polici iznad projekata. Projekti na disku ostaju gde jesu",
-      "Podrška za FL Studio: projekti sa slikom rasporeda, kao i ostali programi",
-      "Klik na znak programa ili na broj faze na vrhu pokazuje samo te projekte",
-      "Verzije miksa: osenči refren i slušaj isti deo iz svih mikseva, u krug i na istoj jačini, sa prelazom koji se ne čuje",
-      "Talas kao u DAW-u: drži Alt i skroluj za zum i visinu, a ispod su LUFS, True Peak i ostali podaci",
-      "Podešavanja u jednom prozoru, sa tvojom fotografijom ili logotipom na vrhu",
-      "Referenca se otvara preko zamućenih projekata, bez smanjivanja prozora",
-      "Nov mikser na vrhu, tema Siva, mirniji izgled i nova ikona"
+      "Veličina cele aplikacije: 75, 100, 125 ili 150 %, u Podešavanjima, pod Izgled",
+      "Nazivi faza ponovo pišu na vrhu prozora, a tri izgleda se jasno razlikuju",
+      "Prozor je pri prvom otvaranju širi, sa tri reda projekata",
+      "Šest reglera u mikseru, a crtice su sada početni izgled talasa",
+      "Slike tema u Podešavanjima su u istim bojama kao aplikacija",
+      "Nova siva ikona"
     ]
   },
   "paket" : {
-    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.0/STUDIO-PROJECTS-1.3.0-azuriranje.zip",
-    "potpis" : "TRH5bQrhh3NlRa8A4BSAx7lE1KIVkESDjfIceF9qW8akPjsWXl8lIYcjzGx77bZQvzpFQkYrLIW1xLvFuC61Cw==",
-    "sha256" : "b96477bf91c0ccd912cc8023420bc8a3f3f6d87b87d87b6bebaebc0cd6e64a10",
-    "velicina" : 8285015
+    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.1/STUDIO-PROJECTS-1.3.1-azuriranje.zip",
+    "potpis" : "6QazHXdDUALecmyKCKHOfflYekELfsa1zjLOzCkdNdyEBLuL38PJhh7u/c6PwOCDIKuxFsSHUbFpYxJQl46BBQ==",
+    "sha256" : "ead8e33a156913ddb3ac448457bffbc3720a55c1c8cfca11017f63e742fb6a2b",
+    "velicina" : 7825431
   },
   "ranije" : [
+    {
+      "novo" : {
+        "en" : [
+          "Groups with your own cover, on a shelf above the projects. Projects stay where they are on the disk",
+          "FL Studio support: projects with a picture of the layout, like the other programs",
+          "Click a program icon or a stage number at the top to see only those projects",
+          "Mix versions: shade the chorus and hear the same part from every mix, looped and equally loud, with a seamless change",
+          "A waveform like in a DAW: hold Option and scroll to zoom or resize, with LUFS, True Peak and more below",
+          "Settings in one window, with your own photo or logo at the top",
+          "Reference opens over your blurred projects, and the window no longer shrinks",
+          "New mixer at the top, a Gray theme, a calmer look and a new icon"
+        ],
+        "sr" : [
+          "Grupe sa svojim coverom, na polici iznad projekata. Projekti na disku ostaju gde jesu",
+          "Podrška za FL Studio: projekti sa slikom rasporeda, kao i ostali programi",
+          "Klik na znak programa ili na broj faze na vrhu pokazuje samo te projekte",
+          "Verzije miksa: osenči refren i slušaj isti deo iz svih mikseva, u krug i na istoj jačini, sa prelazom koji se ne čuje",
+          "Talas kao u DAW-u: drži Alt i skroluj za zum i visinu, a ispod su LUFS, True Peak i ostali podaci",
+          "Podešavanja u jednom prozoru, sa tvojom fotografijom ili logotipom na vrhu",
+          "Referenca se otvara preko zamućenih projekata, bez smanjivanja prozora",
+          "Nov mikser na vrhu, tema Siva, mirniji izgled i nova ikona"
+        ]
+      },
+      "verzija" : "1.3.0"
+    },
     {
       "novo" : {
         "en" : [
@@ -115,5 +136,5 @@
       "verzija" : "1.2.21"
     }
   ],
-  "verzija" : "1.3.0"
+  "verzija" : "1.3.1"
 }
