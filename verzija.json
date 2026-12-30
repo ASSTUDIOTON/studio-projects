@@ -1,20 +1,31 @@
 {
-  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.2/STUDIO-PROJECTS-1.3.2.zip",
+  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.3/STUDIO-PROJECTS-1.3.3.zip",
   "novo" : {
     "en" : [
-      "The Finished mark is the same green circle everywhere, also when you change several projects at once"
+      "The EQ picture in a note uses the colors of the chosen theme, including the ones already saved"
     ],
     "sr" : [
-      "Oznaka „Završen“ je svuda isti zeleni krug sa kvačicom, i kad menjaš više projekata odjednom"
+      "Slika EQ-a u belešci ima boje izabrane teme, i one koje su već sačuvane"
     ]
   },
   "paket" : {
-    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.2/STUDIO-PROJECTS-1.3.2-azuriranje.zip",
-    "potpis" : "5DyclPVsSf1wjW6ra/u4n8j+jGpX334Ltlmc1GCLK6nsYbL/Sov4pu52gLlvY5vuSTisNIV0QSe24BBCUxilDg==",
-    "sha256" : "1cfc430bd50722190a33f6bdbb57c659b089996b2095842c9fb17b5ffe94460a",
-    "velicina" : 7831457
+    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.3/STUDIO-PROJECTS-1.3.3-azuriranje.zip",
+    "potpis" : "cgDqOdSOPTA7/gNyLBjpgsKWym6IaJS3SaKpdRU8m4mzjAD4pt3ZhLFjT4Xd052ls4CJlbUUwZ97HaaHufEnAQ==",
+    "sha256" : "824401a14800db75917e5ed5cb7a39e166be2e64375277e2c0df39ccba5de210",
+    "velicina" : 7830295
   },
   "ranije" : [
+    {
+      "novo" : {
+        "en" : [
+          "The Finished mark is the same green circle everywhere, also when you change several projects at once"
+        ],
+        "sr" : [
+          "Oznaka „Završen“ je svuda isti zeleni krug sa kvačicom, i kad menjaš više projekata odjednom"
+        ]
+      },
+      "verzija" : "1.3.2"
+    },
     {
       "novo" : {
         "en" : [
@@ -147,5 +158,5 @@
       "verzija" : "1.2.21"
     }
   ],
-  "verzija" : "1.3.2"
+  "verzija" : "1.3.3"
 }
