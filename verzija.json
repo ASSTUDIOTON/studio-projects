@@ -1,22 +1,35 @@
 {
-  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.6/STUDIO-PROJECTS-1.3.6.zip",
+  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.7/STUDIO-PROJECTS-1.3.7.zip",
   "novo" : {
     "en" : [
-      "Keyboard shortcuts: arrows to move between projects, 1 to 6 for the stage, and one key each for notes, groups, the editor, analysis, reference and more",
-      "You can change every key in Settings, under Shortcuts"
+      "Bounce a mix, come back to the app, and it finds the new mix by itself, even when it replaced the old file",
+      "While a song plays, “New mix” appears above the player: click to hear it from the same place"
     ],
     "sr" : [
-      "Prečice na tastaturi: strelice za kretanje po projektima, 1 do 6 za fazu, i po jedan taster za belešku, grupu, editor, analizu, referencu i ostalo",
-      "Svaki taster menjaš sam, u Podešavanjima, pod Prečice"
+      "Uradiš mixdown, vratiš se u aplikaciju, i ona sama prepozna nov miks, i kad je snimljen preko starog",
+      "Dok pesma svira, iznad plejera se pojavi „Nov miks“: klik ga pušta od istog mesta"
     ]
   },
   "paket" : {
-    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.6/STUDIO-PROJECTS-1.3.6-azuriranje.zip",
-    "potpis" : "xSujlMw4me1i9p6G1ZmOGEJz1oPPM/VUI2A9wtQrILT97+ZG8wp8AuPNCmdTe/6vM+SX4pJ828kNdwzPhYlKCQ==",
-    "sha256" : "1174768eefed8a4030446a91b89c2002e256b4f8b25f2ce6dd961a8cad859c4e",
-    "velicina" : 9520515
+    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.7/STUDIO-PROJECTS-1.3.7-azuriranje.zip",
+    "potpis" : "Slbf8CuEoRhVhaqdwHO6Md2Y4zqt0RobR1cG1FkHQXl9QctPpCrLeZAWAHVkwVNo59S42m+1SJsgyGtOL/8aCQ==",
+    "sha256" : "15b0d4d4e41afc74f4773759ae1f90feb6bea8a75f73f87877bef8728fe4db6c",
+    "velicina" : 9597712
   },
   "ranije" : [
+    {
+      "novo" : {
+        "en" : [
+          "Keyboard shortcuts: arrows to move between projects, 1 to 6 for the stage, and one key each for notes, groups, the editor, analysis, reference and more",
+          "You can change every key in Settings, under Shortcuts"
+        ],
+        "sr" : [
+          "Prečice na tastaturi: strelice za kretanje po projektima, 1 do 6 za fazu, i po jedan taster za belešku, grupu, editor, analizu, referencu i ostalo",
+          "Svaki taster menjaš sam, u Podešavanjima, pod Prečice"
+        ]
+      },
+      "verzija" : "1.3.6"
+    },
     {
       "novo" : {
         "en" : [
@@ -217,5 +230,5 @@
       "verzija" : "1.2.21"
     }
   ],
-  "verzija" : "1.3.6"
+  "verzija" : "1.3.7"
 }
