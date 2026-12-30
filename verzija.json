@@ -1,26 +1,51 @@
 {
-  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.26/STUDIO-PROJECTS-1.2.26.zip",
+  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.0/STUDIO-PROJECTS-1.3.0.zip",
   "novo" : {
     "en" : [
-      "Select several projects at once (Cmd-click, Shift-click or the check mark button) and set a stage or Finished with one click",
-      "Cmd+Z undoes changes across the whole app, and Cmd+Shift+Z redoes them",
-      "In Reference, a dashed outline shows the loudest parts of the song, and a click loops that part",
-      "The services panel shows only icons, with the name under the mouse"
+      "Groups with your own cover, on a shelf above the projects. Projects stay where they are on the disk",
+      "FL Studio support: projects with a picture of the layout, like the other programs",
+      "Click a program icon or a stage number at the top to see only those projects",
+      "Mix versions: shade the chorus and hear the same part from every mix, looped and equally loud, with a seamless change",
+      "A waveform like in a DAW: hold Option and scroll to zoom or resize, with LUFS, True Peak and more below",
+      "Settings in one window, with your own photo or logo at the top",
+      "Reference opens over your blurred projects, and the window no longer shrinks",
+      "New mixer at the top, a Gray theme, a calmer look and a new icon"
     ],
     "sr" : [
-      "Izaberi više projekata odjednom (Cmd+klik, Shift+klik ili dugme sa kvačicom) i stavi im fazu ili Završeno jednim klikom",
-      "Cmd+Z vraća izmene u celoj aplikaciji, a Cmd+Shift+Z ih ponavlja",
-      "U referenci isprekidan okvir pokazuje najglasnije delove pesme, a klik pušta taj deo u krug",
-      "Tabla sa servisima ima samo ikone, a ime servisa piše pod mišem"
+      "Grupe sa svojim coverom, na polici iznad projekata. Projekti na disku ostaju gde jesu",
+      "Podrška za FL Studio: projekti sa slikom rasporeda, kao i ostali programi",
+      "Klik na znak programa ili na broj faze na vrhu pokazuje samo te projekte",
+      "Verzije miksa: osenči refren i slušaj isti deo iz svih mikseva, u krug i na istoj jačini, sa prelazom koji se ne čuje",
+      "Talas kao u DAW-u: drži Alt i skroluj za zum i visinu, a ispod su LUFS, True Peak i ostali podaci",
+      "Podešavanja u jednom prozoru, sa tvojom fotografijom ili logotipom na vrhu",
+      "Referenca se otvara preko zamućenih projekata, bez smanjivanja prozora",
+      "Nov mikser na vrhu, tema Siva, mirniji izgled i nova ikona"
     ]
   },
   "paket" : {
-    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.2.26/STUDIO-PROJECTS-1.2.26-azuriranje.zip",
-    "potpis" : "Zylwgi5JshVQVpWLZ5hUNzVVhbMT8e7fLU+hV8DRlsNl3FDDguUTtih9p6XGJFU059juNIDcNp+d6DC8oL3bDg==",
-    "sha256" : "efebae9aaf17e538905b63ba4edfb0d437bfa9b34054b04754829c8d62f45611",
-    "velicina" : 7238071
+    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.0/STUDIO-PROJECTS-1.3.0-azuriranje.zip",
+    "potpis" : "TRH5bQrhh3NlRa8A4BSAx7lE1KIVkESDjfIceF9qW8akPjsWXl8lIYcjzGx77bZQvzpFQkYrLIW1xLvFuC61Cw==",
+    "sha256" : "b96477bf91c0ccd912cc8023420bc8a3f3f6d87b87d87b6bebaebc0cd6e64a10",
+    "velicina" : 8285015
   },
   "ranije" : [
+    {
+      "novo" : {
+        "en" : [
+          "Select several projects at once (Cmd-click, Shift-click or the check mark button) and set a stage or Finished with one click",
+          "Cmd+Z undoes changes across the whole app, and Cmd+Shift+Z redoes them",
+          "In Reference, a dashed outline shows the loudest parts of the song, and a click loops that part",
+          "The services panel shows only icons, with the name under the mouse"
+        ],
+        "sr" : [
+          "Izaberi više projekata odjednom (Cmd+klik, Shift+klik ili dugme sa kvačicom) i stavi im fazu ili Završeno jednim klikom",
+          "Cmd+Z vraća izmene u celoj aplikaciji, a Cmd+Shift+Z ih ponavlja",
+          "U referenci isprekidan okvir pokazuje najglasnije delove pesme, a klik pušta taj deo u krug",
+          "Tabla sa servisima ima samo ikone, a ime servisa piše pod mišem"
+        ]
+      },
+      "verzija" : "1.2.26"
+    },
     {
       "novo" : {
         "en" : [
@@ -90,5 +115,5 @@
       "verzija" : "1.2.21"
     }
   ],
-  "verzija" : "1.2.26"
+  "verzija" : "1.3.0"
 }
