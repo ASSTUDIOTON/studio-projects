@@ -1,40 +1,53 @@
 {
-  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.5/STUDIO-PROJECTS-1.3.5.zip",
+  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.6/STUDIO-PROJECTS-1.3.6.zip",
   "novo" : {
     "en" : [
-      "A new editor: select a part of the waveform, then delete it, silence it or change its level. The selected part plays right away",
-      "Save as the original format, WAV, AAC or MP3, and at the loudness you choose if you like",
-      "Markers with text, silence before the song and skipping with the arrow keys",
-      "When you zoom while a song plays, the picture follows the line. A zoomed waveform now moves smoothly on large screens too",
-      "A live view next to the waveform: stereo image, width, spectrum, loudness or left and right",
-      "The latest project sits on the shelf with your groups. Click to select it, and Space plays its mix",
-      "An “Other projects” heading with sorting on click: newest, largest or by name, divided by client, month or year",
-      "A card lifts slightly under the mouse. Set how much in Settings, under Appearance",
-      "In the EQ suggestion you can select several bands at once, and “Reset all” removes them all",
-      "A new blue icon, and while the app is open its Dock icon matches the theme. Blue is the default theme, and your choice stays",
-      "Your own picture behind the project list"
+      "Keyboard shortcuts: arrows to move between projects, 1 to 6 for the stage, and one key each for notes, groups, the editor, analysis, reference and more",
+      "You can change every key in Settings, under Shortcuts"
     ],
     "sr" : [
-      "Nov editor: označi deo na talasu, pa ga obriši, utišaj ili mu promeni jačinu. Označen deo odmah zasvira",
-      "Snimak se čuva kao original, WAV, AAC ili MP3, a po želji i na izabranoj glasnoći",
-      "Markeri sa tekstom, tišina ispred pesme i premotavanje strelicama",
-      "Kad zumiraš dok pesma svira, slika prati liniju. Uvećan talas sada klizi glatko i na velikom ekranu",
-      "Prikaz uživo pored talasa: stereo slika, širina, spektar, glasnoća ili levi i desni kanal",
-      "Poslednji projekat je na polici sa grupama, klik ga izabere, a Space pušta njegov miks",
-      "Naslov „Ostali projekti“ i poredak na klik: najnoviji, najveći ili po imenu, sa podelom po klijentu, mesecu ili godini",
-      "Kartica se blago podigne pod mišem. Jačinu biraš u Podešavanjima, pod Izgled",
-      "U EQ predlogu možeš da označiš više bendova odjednom, a „Poništi sve“ ih sve sklanja",
-      "Nova plava ikona, a dok je aplikacija otvorena, ikona u Dock-u je u boji teme. Plava tema je početna, a tvoj izbor ostaje",
-      "Svoja slika iza spiska projekata"
+      "Prečice na tastaturi: strelice za kretanje po projektima, 1 do 6 za fazu, i po jedan taster za belešku, grupu, editor, analizu, referencu i ostalo",
+      "Svaki taster menjaš sam, u Podešavanjima, pod Prečice"
     ]
   },
   "paket" : {
-    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.5/STUDIO-PROJECTS-1.3.5-azuriranje.zip",
-    "potpis" : "sWV3hc1PYKvx01zy57aZKrCLCZTAsG4O+/4LyVYPxpwaAOwjaHlSf+h6OhLIaRDbvSOE+q9Jum/GRXbKBY68CA==",
-    "sha256" : "d31f43945fcd84138cd2d1c1c5a2a1b2a97eba80afac6ed50d810d533eced00c",
-    "velicina" : 9300833
+    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.6/STUDIO-PROJECTS-1.3.6-azuriranje.zip",
+    "potpis" : "xSujlMw4me1i9p6G1ZmOGEJz1oPPM/VUI2A9wtQrILT97+ZG8wp8AuPNCmdTe/6vM+SX4pJ828kNdwzPhYlKCQ==",
+    "sha256" : "1174768eefed8a4030446a91b89c2002e256b4f8b25f2ce6dd961a8cad859c4e",
+    "velicina" : 9520515
   },
   "ranije" : [
+    {
+      "novo" : {
+        "en" : [
+          "A new editor: select a part of the waveform, then delete it, silence it or change its level. The selected part plays right away",
+          "Save as the original format, WAV, AAC or MP3, and at the loudness you choose if you like",
+          "Markers with text, silence before the song and skipping with the arrow keys",
+          "When you zoom while a song plays, the picture follows the line. A zoomed waveform now moves smoothly on large screens too",
+          "A live view next to the waveform: stereo image, width, spectrum, loudness or left and right",
+          "The latest project sits on the shelf with your groups. Click to select it, and Space plays its mix",
+          "An “Other projects” heading with sorting on click: newest, largest or by name, divided by client, month or year",
+          "A card lifts slightly under the mouse. Set how much in Settings, under Appearance",
+          "In the EQ suggestion you can select several bands at once, and “Reset all” removes them all",
+          "A new blue icon, and while the app is open its Dock icon matches the theme. Blue is the default theme, and your choice stays",
+          "Your own picture behind the project list"
+        ],
+        "sr" : [
+          "Nov editor: označi deo na talasu, pa ga obriši, utišaj ili mu promeni jačinu. Označen deo odmah zasvira",
+          "Snimak se čuva kao original, WAV, AAC ili MP3, a po želji i na izabranoj glasnoći",
+          "Markeri sa tekstom, tišina ispred pesme i premotavanje strelicama",
+          "Kad zumiraš dok pesma svira, slika prati liniju. Uvećan talas sada klizi glatko i na velikom ekranu",
+          "Prikaz uživo pored talasa: stereo slika, širina, spektar, glasnoća ili levi i desni kanal",
+          "Poslednji projekat je na polici sa grupama, klik ga izabere, a Space pušta njegov miks",
+          "Naslov „Ostali projekti“ i poredak na klik: najnoviji, najveći ili po imenu, sa podelom po klijentu, mesecu ili godini",
+          "Kartica se blago podigne pod mišem. Jačinu biraš u Podešavanjima, pod Izgled",
+          "U EQ predlogu možeš da označiš više bendova odjednom, a „Poništi sve“ ih sve sklanja",
+          "Nova plava ikona, a dok je aplikacija otvorena, ikona u Dock-u je u boji teme. Plava tema je početna, a tvoj izbor ostaje",
+          "Svoja slika iza spiska projekata"
+        ]
+      },
+      "verzija" : "1.3.5"
+    },
     {
       "novo" : {
         "en" : [
@@ -204,5 +217,5 @@
       "verzija" : "1.2.21"
     }
   ],
-  "verzija" : "1.3.5"
+  "verzija" : "1.3.6"
 }
