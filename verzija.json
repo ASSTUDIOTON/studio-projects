@@ -1,36 +1,49 @@
 {
-  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.11/STUDIO-PROJECTS-1.3.11.zip",
+  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.12/STUDIO-PROJECTS-1.3.12.zip",
   "novo" : {
     "en" : [
-      "STUDIO EDITOR: drop any audio file on the window or on the Dock icon, and the editor opens in its own window",
-      "Fades in the middle of a song: select a part and press F for a fade in or ⇧ F for a fade out. Grab it inside to change the depth, or by the edge to change the length, and the waveform shows how it will sound",
-      "Silence with one click: at the line, at the start or at the end. The T key does the same",
-      "A deleted part disappears from the waveform at once and the rest joins up",
-      "Grab the small handle on the orange line and drag it",
-      "Analysis measures only the selected part, when there is one",
-      "A gray look for the editor, with an optional black waveform",
-      "Rename a project from the app, together with its older versions. You can also show the folder name instead of the file name",
-      "Buttons show their shortcuts. The O key opens the streaming services, and S, Y, A, T, Z and D choose one"
+      "A new icon for audio files: when you choose in Finder to always open WAV, MP3 or another format in STUDIO PROJECTS, all those files get our icon, with their format on it",
+      "How to choose it: Cmd + I on a file, “Open with”, STUDIO PROJECTS, then “Change All…”"
     ],
     "sr" : [
-      "STUDIO EDITOR: prevuci bilo koji snimak na prozor ili na ikonu u Dock-u, i otvara se editor u svom prozoru",
-      "Fade usred pesme: označi deo i pritisni F za fade in ili ⇧ F za fade out. Uhvati ga iznutra za dubinu, a ivicu za dužinu, i talas odmah pokazuje kako će zvučati",
-      "Tišina na jedan klik: na liniji, na početku ili na kraju. Tu je i taster T",
-      "Obrisan deo odmah nestaje sa talasa, a ostatak se spoji",
-      "Kockicu na narandžastoj liniji uhvatiš mišem i vučeš",
-      "Analiza meri samo označen deo, kad ga ima",
-      "Siv izgled editora, a uz njega i crn talas",
-      "Preimenuj projekat iz aplikacije, zajedno sa starijim verzijama. Umesto imena fajla može da piše ime foldera",
-      "Prečice pišu i u opisu dugmadi. Taster O otvara servise za striming, a slova S, Y, A, T, Z i D ih biraju"
+      "Nova ikona za snimke: kad u Finder-u izabereš da se WAV, MP3 ili drugi format uvek otvara u STUDIO PROJECTS, svi ti fajlovi dobijaju našu ikonu, sa svojim formatom na njoj",
+      "Kako se bira: Cmd + I na snimku, „Open with“, STUDIO PROJECTS, pa „Change All…“"
     ]
   },
   "paket" : {
-    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.11/STUDIO-PROJECTS-1.3.11-azuriranje.zip",
-    "potpis" : "v8u/cdNjr1THfXhS+JsOe/jzUk+G3r9nTj+AoRjbXfLF2+qNumXPntsFDtMXqvrBNCPkT4e1zWxaQWrMngKfAg==",
-    "sha256" : "868d597a33a0752356133f5b1732743cda9701944485fcc67b44a7699e2e2716",
-    "velicina" : 10458830
+    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.12/STUDIO-PROJECTS-1.3.12-azuriranje.zip",
+    "potpis" : "K48Rv28uVzZs49b23qMgEe69xmVj5IJNC1NJnSjZCTjEqg5zQXuHNaHooWwiMgvejWHLYloojtU02OfcOCSACw==",
+    "sha256" : "affced99fb3238c1681a903899fa56aa6d4973493305b1ed6ed411b46c45aae2",
+    "velicina" : 10957447
   },
   "ranije" : [
+    {
+      "novo" : {
+        "en" : [
+          "STUDIO EDITOR: drop any audio file on the window or on the Dock icon, and the editor opens in its own window",
+          "Fades in the middle of a song: select a part and press F for a fade in or ⇧ F for a fade out. Grab it inside to change the depth, or by the edge to change the length, and the waveform shows how it will sound",
+          "Silence with one click: at the line, at the start or at the end. The T key does the same",
+          "A deleted part disappears from the waveform at once and the rest joins up",
+          "Grab the small handle on the orange line and drag it",
+          "Analysis measures only the selected part, when there is one",
+          "A gray look for the editor, with an optional black waveform",
+          "Rename a project from the app, together with its older versions. You can also show the folder name instead of the file name",
+          "Buttons show their shortcuts. The O key opens the streaming services, and S, Y, A, T, Z and D choose one"
+        ],
+        "sr" : [
+          "STUDIO EDITOR: prevuci bilo koji snimak na prozor ili na ikonu u Dock-u, i otvara se editor u svom prozoru",
+          "Fade usred pesme: označi deo i pritisni F za fade in ili ⇧ F za fade out. Uhvati ga iznutra za dubinu, a ivicu za dužinu, i talas odmah pokazuje kako će zvučati",
+          "Tišina na jedan klik: na liniji, na početku ili na kraju. Tu je i taster T",
+          "Obrisan deo odmah nestaje sa talasa, a ostatak se spoji",
+          "Kockicu na narandžastoj liniji uhvatiš mišem i vučeš",
+          "Analiza meri samo označen deo, kad ga ima",
+          "Siv izgled editora, a uz njega i crn talas",
+          "Preimenuj projekat iz aplikacije, zajedno sa starijim verzijama. Umesto imena fajla može da piše ime foldera",
+          "Prečice pišu i u opisu dugmadi. Taster O otvara servise za striming, a slova S, Y, A, T, Z i D ih biraju"
+        ]
+      },
+      "verzija" : "1.3.11"
+    },
     {
       "novo" : {
         "en" : [
@@ -213,24 +226,7 @@
         ]
       },
       "verzija" : "1.3.0"
-    },
-    {
-      "novo" : {
-        "en" : [
-          "Select several projects at once (Cmd-click, Shift-click or the check mark button) and set a stage or Finished with one click",
-          "Cmd+Z undoes changes across the whole app, and Cmd+Shift+Z redoes them",
-          "In Reference, a dashed outline shows the loudest parts of the song, and a click loops that part",
-          "The services panel shows only icons, with the name under the mouse"
-        ],
-        "sr" : [
-          "Izaberi više projekata odjednom (Cmd+klik, Shift+klik ili dugme sa kvačicom) i stavi im fazu ili Završeno jednim klikom",
-          "Cmd+Z vraća izmene u celoj aplikaciji, a Cmd+Shift+Z ih ponavlja",
-          "U referenci isprekidan okvir pokazuje najglasnije delove pesme, a klik pušta taj deo u krug",
-          "Tabla sa servisima ima samo ikone, a ime servisa piše pod mišem"
-        ]
-      },
-      "verzija" : "1.2.26"
     }
   ],
-  "verzija" : "1.3.11"
+  "verzija" : "1.3.12"
 }
