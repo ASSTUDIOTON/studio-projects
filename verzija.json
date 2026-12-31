@@ -1,24 +1,51 @@
 {
-  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.10/STUDIO-PROJECTS-1.3.10.zip",
+  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.11/STUDIO-PROJECTS-1.3.11.zip",
   "novo" : {
     "en" : [
-      "While a song plays, hold Option and scroll: the zoom goes where your mouse is, and when you release Option the view returns to where the song is playing",
-      "Click while holding Option and the song continues from there; works in the player and the editor",
-      "The editor button now has a moving pencil, so it is easier to tell apart from “Analysis”"
+      "STUDIO EDITOR: drop any audio file on the window or on the Dock icon, and the editor opens in its own window",
+      "Fades in the middle of a song: select a part and press F for a fade in or ⇧ F for a fade out. Grab it inside to change the depth, or by the edge to change the length, and the waveform shows how it will sound",
+      "Silence with one click: at the line, at the start or at the end. The T key does the same",
+      "A deleted part disappears from the waveform at once and the rest joins up",
+      "Grab the small handle on the orange line and drag it",
+      "Analysis measures only the selected part, when there is one",
+      "A gray look for the editor, with an optional black waveform",
+      "Rename a project from the app, together with its older versions. You can also show the folder name instead of the file name",
+      "Buttons show their shortcuts. The O key opens the streaming services, and S, Y, A, T, Z and D choose one"
     ],
     "sr" : [
-      "Dok pesma svira, drži Option i skroluj: zum ide tamo gde je miš, a kad pustiš Option slika se vrati na mesto gde pesma svira",
-      "Klikni dok držiš Option i pesma nastavlja odatle; isto u plejeru i u editoru",
-      "Dugme za editor sada ima olovku koja se pomera, da ga lakše razlikuješ od dugmeta „Analiza“"
+      "STUDIO EDITOR: prevuci bilo koji snimak na prozor ili na ikonu u Dock-u, i otvara se editor u svom prozoru",
+      "Fade usred pesme: označi deo i pritisni F za fade in ili ⇧ F za fade out. Uhvati ga iznutra za dubinu, a ivicu za dužinu, i talas odmah pokazuje kako će zvučati",
+      "Tišina na jedan klik: na liniji, na početku ili na kraju. Tu je i taster T",
+      "Obrisan deo odmah nestaje sa talasa, a ostatak se spoji",
+      "Kockicu na narandžastoj liniji uhvatiš mišem i vučeš",
+      "Analiza meri samo označen deo, kad ga ima",
+      "Siv izgled editora, a uz njega i crn talas",
+      "Preimenuj projekat iz aplikacije, zajedno sa starijim verzijama. Umesto imena fajla može da piše ime foldera",
+      "Prečice pišu i u opisu dugmadi. Taster O otvara servise za striming, a slova S, Y, A, T, Z i D ih biraju"
     ]
   },
   "paket" : {
-    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.10/STUDIO-PROJECTS-1.3.10-azuriranje.zip",
-    "potpis" : "+3I4LviqMIfNCyv9WpeTQKlNFvozDSnohMTZLygK63LGUE1wBqWyZfF0QnQQT4hteXUWEL1UvKPrN4vOI2/cBA==",
-    "sha256" : "069f1c09be850273305884622ce7baa8619dfacfa95484abbb043580930b19db",
-    "velicina" : 9681080
+    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.11/STUDIO-PROJECTS-1.3.11-azuriranje.zip",
+    "potpis" : "v8u/cdNjr1THfXhS+JsOe/jzUk+G3r9nTj+AoRjbXfLF2+qNumXPntsFDtMXqvrBNCPkT4e1zWxaQWrMngKfAg==",
+    "sha256" : "868d597a33a0752356133f5b1732743cda9701944485fcc67b44a7699e2e2716",
+    "velicina" : 10458830
   },
   "ranije" : [
+    {
+      "novo" : {
+        "en" : [
+          "While a song plays, hold Option and scroll: the zoom goes where your mouse is, and when you release Option the view returns to where the song is playing",
+          "Click while holding Option and the song continues from there; works in the player and the editor",
+          "The editor button now has a moving pencil, so it is easier to tell apart from “Analysis”"
+        ],
+        "sr" : [
+          "Dok pesma svira, drži Option i skroluj: zum ide tamo gde je miš, a kad pustiš Option slika se vrati na mesto gde pesma svira",
+          "Klikni dok držiš Option i pesma nastavlja odatle; isto u plejeru i u editoru",
+          "Dugme za editor sada ima olovku koja se pomera, da ga lakše razlikuješ od dugmeta „Analiza“"
+        ]
+      },
+      "verzija" : "1.3.10"
+    },
     {
       "novo" : {
         "en" : [
@@ -203,24 +230,7 @@
         ]
       },
       "verzija" : "1.2.26"
-    },
-    {
-      "novo" : {
-        "en" : [
-          "The project picture shows the stage name (EDITING, MIXING, RECORDING…) instead of an icon",
-          "In Reference, one pulsing icon switches from the whole song to a part of it",
-          "Two circles for stereo and one for mono, next to the Stereo tab",
-          "Names are easier to read when you have four or five references"
-        ],
-        "sr" : [
-          "Na slici projekta piše ime faze (EDIT, MIKS, SNIMANJE…) umesto ikone",
-          "U referenci jedna ikona koja pulsira prelazi sa cele pesme na samo jedan deo",
-          "Dva kruga za stereo i jedan za mono, pored kartice Stereo",
-          "Imena se lakše čitaju kad imaš četiri ili pet referenci"
-        ]
-      },
-      "verzija" : "1.2.25"
     }
   ],
-  "verzija" : "1.3.10"
+  "verzija" : "1.3.11"
 }
