@@ -1,22 +1,37 @@
 {
-  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.12/STUDIO-PROJECTS-1.3.12.zip",
+  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.13/STUDIO-PROJECTS-1.3.13.zip",
   "novo" : {
     "en" : [
-      "A new icon for audio files: when you choose in Finder to always open WAV, MP3 or another format in STUDIO PROJECTS, all those files get our icon, with their format on it",
-      "How to choose it: Cmd + I on a file, “Open with”, STUDIO PROJECTS, then “Change All…”"
+      "Smart fade: select the end of a song and press F for a fade out, or the start for a fade in. It works in the first and last 10 seconds, and thin lines above the waveform show how far",
+      "When you drop a file on the window, the editor opens with a smooth transition and the waveform grows in",
+      "All three editor looks are right in the menu: Basic look, Gray and Gray, black waveform"
     ],
     "sr" : [
-      "Nova ikona za snimke: kad u Finder-u izabereš da se WAV, MP3 ili drugi format uvek otvara u STUDIO PROJECTS, svi ti fajlovi dobijaju našu ikonu, sa svojim formatom na njoj",
-      "Kako se bira: Cmd + I na snimku, „Open with“, STUDIO PROJECTS, pa „Change All…“"
+      "Pametan fade: označi kraj pesme i pritisni F, dobijaš fade out, a na početku fade in. Važi za prvih i poslednjih 10 sekundi, a tanke linije iznad talasa pokazuju dokle",
+      "Kad prevučeš snimak na prozor, editor se otvori mekim prelazom, a talas izraste",
+      "Sva tri izgleda editora su odmah u meniju: Osnovni izgled, Siva i Siva, crn talas"
     ]
   },
   "paket" : {
-    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.12/STUDIO-PROJECTS-1.3.12-azuriranje.zip",
-    "potpis" : "K48Rv28uVzZs49b23qMgEe69xmVj5IJNC1NJnSjZCTjEqg5zQXuHNaHooWwiMgvejWHLYloojtU02OfcOCSACw==",
-    "sha256" : "affced99fb3238c1681a903899fa56aa6d4973493305b1ed6ed411b46c45aae2",
-    "velicina" : 10957447
+    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.13/STUDIO-PROJECTS-1.3.13-azuriranje.zip",
+    "potpis" : "A+FIy0pqWM1HmATY4JGu0bpd/PF+p3qPPA21EA8qg/Ny4TZ4/ZnjKyXF+UfV2Din6DVCYi2Y+/iOEt2NKqSxAQ==",
+    "sha256" : "59868507aaa6c858bcde1abae92df2da15fa226826e20f99232770d53dc3c321",
+    "velicina" : 11001882
   },
   "ranije" : [
+    {
+      "novo" : {
+        "en" : [
+          "A new icon for audio files: when you choose in Finder to always open WAV, MP3 or another format in STUDIO PROJECTS, all those files get our icon, with their format on it",
+          "How to choose it: Cmd + I on a file, “Open with”, STUDIO PROJECTS, then “Change All…”"
+        ],
+        "sr" : [
+          "Nova ikona za snimke: kad u Finder-u izabereš da se WAV, MP3 ili drugi format uvek otvara u STUDIO PROJECTS, svi ti fajlovi dobijaju našu ikonu, sa svojim formatom na njoj",
+          "Kako se bira: Cmd + I na snimku, „Open with“, STUDIO PROJECTS, pa „Change All…“"
+        ]
+      },
+      "verzija" : "1.3.12"
+    },
     {
       "novo" : {
         "en" : [
@@ -201,32 +216,7 @@
         ]
       },
       "verzija" : "1.3.1"
-    },
-    {
-      "novo" : {
-        "en" : [
-          "Groups with your own cover, on a shelf above the projects. Projects stay where they are on the disk",
-          "FL Studio support: projects with a picture of the layout, like the other programs",
-          "Click a program icon or a stage number at the top to see only those projects",
-          "Mix versions: shade the chorus and hear the same part from every mix, looped and equally loud, with a seamless change",
-          "A waveform like in a DAW: hold Option and scroll to zoom or resize, with LUFS, True Peak and more below",
-          "Settings in one window, with your own photo or logo at the top",
-          "Reference opens over your blurred projects, and the window no longer shrinks",
-          "New mixer at the top, a Gray theme, a calmer look and a new icon"
-        ],
-        "sr" : [
-          "Grupe sa svojim coverom, na polici iznad projekata. Projekti na disku ostaju gde jesu",
-          "Podrška za FL Studio: projekti sa slikom rasporeda, kao i ostali programi",
-          "Klik na znak programa ili na broj faze na vrhu pokazuje samo te projekte",
-          "Verzije miksa: osenči refren i slušaj isti deo iz svih mikseva, u krug i na istoj jačini, sa prelazom koji se ne čuje",
-          "Talas kao u DAW-u: drži Alt i skroluj za zum i visinu, a ispod su LUFS, True Peak i ostali podaci",
-          "Podešavanja u jednom prozoru, sa tvojom fotografijom ili logotipom na vrhu",
-          "Referenca se otvara preko zamućenih projekata, bez smanjivanja prozora",
-          "Nov mikser na vrhu, tema Siva, mirniji izgled i nova ikona"
-        ]
-      },
-      "verzija" : "1.3.0"
     }
   ],
-  "verzija" : "1.3.12"
+  "verzija" : "1.3.13"
 }
