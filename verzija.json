@@ -1,24 +1,39 @@
 {
-  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.9/STUDIO-PROJECTS-1.3.9.zip",
+  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.10/STUDIO-PROJECTS-1.3.10.zip",
   "novo" : {
     "en" : [
-      "A new Demo stage with a keyboard icon, for songs that are still a sketch",
-      "Demo is also on key 7; keys 1 to 6 stay the same",
-      "Program icons now show over your own header picture too; you can hide them in Settings, under Appearance"
+      "While a song plays, hold Option and scroll: the zoom goes where your mouse is, and when you release Option the view returns to where the song is playing",
+      "Click while holding Option and the song continues from there; works in the player and the editor",
+      "The editor button now has a moving pencil, so it is easier to tell apart from “Analysis”"
     ],
     "sr" : [
-      "Nova faza Demo, sa ikonom klavijature: za pesme koje su tek skica",
-      "Demo je i na tasteru 7, a tasteri od 1 do 6 su ostali isti",
-      "Ikone programa se sada vide i uz tvoju sliku na vrhu prozora; možeš da ih skloniš u Podešavanjima, pod Izgled"
+      "Dok pesma svira, drži Option i skroluj: zum ide tamo gde je miš, a kad pustiš Option slika se vrati na mesto gde pesma svira",
+      "Klikni dok držiš Option i pesma nastavlja odatle; isto u plejeru i u editoru",
+      "Dugme za editor sada ima olovku koja se pomera, da ga lakše razlikuješ od dugmeta „Analiza“"
     ]
   },
   "paket" : {
-    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.9/STUDIO-PROJECTS-1.3.9-azuriranje.zip",
-    "potpis" : "IZrSzQXrsDn6ZOhZr3PT91Ybvc39UrosPM5S6+XCqFM9T449B6KWW7cv8aLIveq8hpV3JDaTjJkOgx31k5FbCA==",
-    "sha256" : "cd9eac3d32404f3497e654d052cbbbcd466006da3eabaf823ef9e45f99ed8354",
-    "velicina" : 9658335
+    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.10/STUDIO-PROJECTS-1.3.10-azuriranje.zip",
+    "potpis" : "+3I4LviqMIfNCyv9WpeTQKlNFvozDSnohMTZLygK63LGUE1wBqWyZfF0QnQQT4hteXUWEL1UvKPrN4vOI2/cBA==",
+    "sha256" : "069f1c09be850273305884622ce7baa8619dfacfa95484abbb043580930b19db",
+    "velicina" : 9681080
   },
   "ranije" : [
+    {
+      "novo" : {
+        "en" : [
+          "A new Demo stage with a keyboard icon, for songs that are still a sketch",
+          "Demo is also on key 7; keys 1 to 6 stay the same",
+          "Program icons now show over your own header picture too; you can hide them in Settings, under Appearance"
+        ],
+        "sr" : [
+          "Nova faza Demo, sa ikonom klavijature: za pesme koje su tek skica",
+          "Demo je i na tasteru 7, a tasteri od 1 do 6 su ostali isti",
+          "Ikone programa se sada vide i uz tvoju sliku na vrhu prozora; možeš da ih skloniš u Podešavanjima, pod Izgled"
+        ]
+      },
+      "verzija" : "1.3.9"
+    },
     {
       "novo" : {
         "en" : [
@@ -205,26 +220,7 @@
         ]
       },
       "verzija" : "1.2.25"
-    },
-    {
-      "novo" : {
-        "en" : [
-          "EQ suggestion in Reference: see and hear what to change on the master to get closer to a song you like",
-          "Adjust the EQ yourself: drag bands, double-click to add, right-click for the type, with Mid and Side",
-          "Save the EQ to the note as a picture with all the numbers, then save or send it",
-          "Compare one part, the average of references or the stereo width, and use any file as your mix",
-          "Switch mix versions inside Reference, now with A and B tiles"
-        ],
-        "sr" : [
-          "EQ predlog u referenci: vidiš i odmah čuješ šta da promeniš na masteru da se približiš pesmi koju voliš",
-          "EQ podešavaš i sam: povlačiš bendove, dvoklik dodaje, desni klik bira tip, uz Mid i Side",
-          "EQ se čuva u belešku kao slika sa svim brojevima, koju možeš da sačuvaš ili pošalješ",
-          "Poredi samo deo pesme, prosek referenci ili širinu stereo slike, a tvoj miks može da bude bilo koji snimak",
-          "Verziju miksa menjaš i u referenci, a umesto natpisa su pločice A i B"
-        ]
-      },
-      "verzija" : "1.2.24"
     }
   ],
-  "verzija" : "1.3.9"
+  "verzija" : "1.3.10"
 }
