@@ -1,24 +1,49 @@
 {
-  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.13/STUDIO-PROJECTS-1.3.13.zip",
+  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.14/STUDIO-PROJECTS-1.3.14.zip",
   "novo" : {
     "en" : [
-      "Smart fade: select the end of a song and press F for a fade out, or the start for a fade in. It works in the first and last 10 seconds, and thin lines above the waveform show how far",
-      "When you drop a file on the window, the editor opens with a smooth transition and the waveform grows in",
-      "All three editor looks are right in the menu: Basic look, Gray and Gray, black waveform"
+      "The app opens almost twice as fast, and so does an audio file from Finder",
+      "When you close the window, the app stays ready in the background, and it starts quietly with your Mac; both choices are in Settings > Startup, and Cmd + Q quits it completely",
+      "When a project has no mix, Space says so right on the project and offers “Choose a mix…”, and the song in the player is left alone",
+      "Switching between grid and list is now instant",
+      "When you scroll down, the “Back to top” button returns you to the start; Cmd + up arrow does the same",
+      "When the analysis shows its result, a click anywhere closes it",
+      "Fixed: the drop message for STUDIO EDITOR no longer stays on the screen after you drop a file",
+      "Fixed: the STUDIO EDITOR window now has a minimum size, so it can no longer shrink until it disappears"
     ],
     "sr" : [
-      "Pametan fade: označi kraj pesme i pritisni F, dobijaš fade out, a na početku fade in. Važi za prvih i poslednjih 10 sekundi, a tanke linije iznad talasa pokazuju dokle",
-      "Kad prevučeš snimak na prozor, editor se otvori mekim prelazom, a talas izraste",
-      "Sva tri izgleda editora su odmah u meniju: Osnovni izgled, Siva i Siva, crn talas"
+      "Aplikacija se otvara skoro duplo brže, i snimak iz Finder-a isto",
+      "Kad zatvoriš prozor, aplikacija ostaje spremna u pozadini, a tiho se pokreće i zajedno sa Mac-om; oba izbora su u Podešavanja > Pokretanje, a Cmd + Q je gasi skroz",
+      "Kad projekat nema miks, Space to napiše na samom projektu i nudi „Izaberi miks…“, a pesma u plejeru ostaje kakva jeste",
+      "Mreža i spisak se sada menjaju trenutno",
+      "Kad odlistaš dole, dugme „Na vrh“ te vraća na početak; isto radi i Cmd + strelica gore",
+      "Kad analiza pokaže rezultat, klik bilo gde ga zatvara",
+      "Ispravljeno: natpis „Pusti u STUDIO EDITOR“ više ne ostaje na ekranu kad pustiš snimak",
+      "Ispravljeno: prozor STUDIO EDITOR ima najmanju veličinu, pa više ne može da se smanji dok ne nestane"
     ]
   },
   "paket" : {
-    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.13/STUDIO-PROJECTS-1.3.13-azuriranje.zip",
-    "potpis" : "A+FIy0pqWM1HmATY4JGu0bpd/PF+p3qPPA21EA8qg/Ny4TZ4/ZnjKyXF+UfV2Din6DVCYi2Y+/iOEt2NKqSxAQ==",
-    "sha256" : "59868507aaa6c858bcde1abae92df2da15fa226826e20f99232770d53dc3c321",
-    "velicina" : 11001882
+    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.14/STUDIO-PROJECTS-1.3.14-azuriranje.zip",
+    "potpis" : "01Fdx6oI41Kj7H7QYNa6uXjqbTI3FEdwJFwCvj8zp8vHarSQi5swwxNmoVh4tS7T65kfCKoUuVy9cgWAWOCCAg==",
+    "sha256" : "2af8bb74005239c2a7b8a4bcc11529f6c4b4d91bc1bcd8dd1d7495eb04ff234a",
+    "velicina" : 11232862
   },
   "ranije" : [
+    {
+      "novo" : {
+        "en" : [
+          "Smart fade: select the end of a song and press F for a fade out, or the start for a fade in. It works in the first and last 10 seconds, and thin lines above the waveform show how far",
+          "When you drop a file on the window, the editor opens with a smooth transition and the waveform grows in",
+          "All three editor looks are right in the menu: Basic look, Gray and Gray, black waveform"
+        ],
+        "sr" : [
+          "Pametan fade: označi kraj pesme i pritisni F, dobijaš fade out, a na početku fade in. Važi za prvih i poslednjih 10 sekundi, a tanke linije iznad talasa pokazuju dokle",
+          "Kad prevučeš snimak na prozor, editor se otvori mekim prelazom, a talas izraste",
+          "Sva tri izgleda editora su odmah u meniju: Osnovni izgled, Siva i Siva, crn talas"
+        ]
+      },
+      "verzija" : "1.3.13"
+    },
     {
       "novo" : {
         "en" : [
@@ -195,28 +220,7 @@
         ]
       },
       "verzija" : "1.3.2"
-    },
-    {
-      "novo" : {
-        "en" : [
-          "Size of the whole app: 75, 100, 125 or 150 %, in Settings, under Appearance",
-          "Stage names are back at the top of the window, with three clearly different looks",
-          "A wider window on first opening, with three rows of projects",
-          "Six faders in the mixer, and bars are now the default waveform",
-          "Theme pictures in Settings match the real colors",
-          "A new gray icon"
-        ],
-        "sr" : [
-          "Veličina cele aplikacije: 75, 100, 125 ili 150 %, u Podešavanjima, pod Izgled",
-          "Nazivi faza ponovo pišu na vrhu prozora, a tri izgleda se jasno razlikuju",
-          "Prozor je pri prvom otvaranju širi, sa tri reda projekata",
-          "Šest reglera u mikseru, a crtice su sada početni izgled talasa",
-          "Slike tema u Podešavanjima su u istim bojama kao aplikacija",
-          "Nova siva ikona"
-        ]
-      },
-      "verzija" : "1.3.1"
     }
   ],
-  "verzija" : "1.3.13"
+  "verzija" : "1.3.14"
 }
