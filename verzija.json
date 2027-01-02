@@ -1,20 +1,62 @@
 {
-  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.15/STUDIO-PROJECTS-1.3.15.zip",
+  "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.4.1/LEKA-PROJECTS-1.4.1.zip",
   "novo" : {
     "en" : [
-      "In the editor, double-click the orange handle to go back to the start and stop; Space plays from there"
+      "The app is now called LEKA PROJECTS, with a new logo. Your projects, notes and registration stay",
+      "A new dark gray icon, and Gray is the default theme. If you use another theme, it stays",
+      "“Contact support” and our website lekaaudio.com are in About and in the Help menu",
+      "A new installation opens in English. Serbian is on the globe icon, and your own choice stays",
+      "The trial starts with one click and needs the internet. If your 30 days have started, they continue"
     ],
     "sr" : [
-      "U editoru dvoklik na narandžastu kockicu vraća pesmu na početak i zaustavlja je, a Space je pušta odatle"
+      "Program se sada zove LEKA PROJECTS, sa novim logotipom. Tvoji projekti, beleške i registracija ostaju",
+      "Nova tamno siva ikona, a Siva je početna tema. Ako koristiš drugu temu, ona ostaje",
+      "„Piši podršci“ i naš sajt lekaaudio.com su u „O aplikaciji“ i u meniju Help",
+      "Nova instalacija se otvara na engleskom. Srpski je na znaku globusa, a tvoj izbor ostaje",
+      "Probni period počinje jednim klikom, uz internet. Ako ti je 30 dana već počelo, samo se nastavlja"
     ]
   },
   "paket" : {
-    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.3.15/STUDIO-PROJECTS-1.3.15-azuriranje.zip",
-    "potpis" : "Sw8jweHCShLtB1lwtZ8iDLEFFPP0xJ85ERtncFOv4x9RngRpOA09odQfR8Q7dVHsEWxr4nHixmiWaAfCYtEaBQ==",
-    "sha256" : "6f8d9f8aa1a483f9ceef6f31a9336aea370f595f9621cfb6e4b2bb5467a35608",
-    "velicina" : 11234855
+    "adresa" : "https://github.com/ASSTUDIOTON/studio-projects/releases/download/v1.4.1/LEKA-PROJECTS-1.4.1-azuriranje.zip",
+    "potpis" : "R4L4E2qUwYRZVi49nD8DRJm5GmaRGFJmbojYxwRFf7E8aJpKyIjzptpr6uMnSCzcF5BZ7A3phXoQgQKIrPDjCA==",
+    "sha256" : "c8bd04af83f9d81967d921cacb371dc4ecacc2dfed130b73d2e3046f5e726c3a",
+    "velicina" : 12006121
   },
   "ranije" : [
+    {
+      "novo" : {
+        "en" : [
+          "Reference (A/B) has the new look and features of our LEKA A/B plugin: large A and B buttons, a live curve and a reference waveform you can click",
+          "Blind: listen without names, pick what sounds better, and only then see which one it was; works with all references at once too",
+          "Match reference: one click sets the EQ as close to the reference as it can and tells you how much difference is left",
+          "EQ in the menu bar: a picture with all the numbers sits on an icon at the top right, so you can copy it while you work in the DAW",
+          "Switching between A and B is smooth, and with “Same place” both songs play from the same moment; left and right arrows change the reference",
+          "The Gray theme has a new, calmer shading, and the old gray is still there as “Gray 2”",
+          "The analysis result now appears in the middle of the editor"
+        ],
+        "sr" : [
+          "Referenca (A/B) ima nov izgled i mogućnosti našeg plugina LEKA A/B: velika dugmad A i B, živa kriva i talas reference na koji se klikne",
+          "Na slepo: slušaš bez imena, izabereš šta ti bolje zvuči, pa tek onda vidiš šta je to bilo; može i sa svim referencama odjednom",
+          "Prilagodi referenci: jedan klik podesi EQ što bliže referenci i kaže kolika je razlika ostala",
+          "EQ u menu baru: slika sa svim brojevima je na ikoni gore desno, pa je prepišeš dok radiš u DAW-u",
+          "Prelaz između A i B je mekan, a uz „Isto mesto“ obe pesme idu od istog trenutka; strelice levo i desno menjaju referencu",
+          "Siva tema ima nov, mirniji preliv, a stara siva je ostala kao „Siva 2“",
+          "Rezultat analize je sada na sredini editora"
+        ]
+      },
+      "verzija" : "1.4.0"
+    },
+    {
+      "novo" : {
+        "en" : [
+          "In the editor, double-click the orange handle to go back to the start and stop; Space plays from there"
+        ],
+        "sr" : [
+          "U editoru dvoklik na narandžastu kockicu vraća pesmu na početak i zaustavlja je, a Space je pušta odatle"
+        ]
+      },
+      "verzija" : "1.3.15"
+    },
     {
       "novo" : {
         "en" : [
@@ -194,33 +236,7 @@
         ]
       },
       "verzija" : "1.3.5"
-    },
-    {
-      "novo" : {
-        "en" : [
-          "An “Analysis” button in the player, scissors and reference: RMS, LUFS, True Peak and more, in large numbers, only when you need them",
-          "Prefer the numbers always on the bar? Settings, Sound",
-          "The scissors always show a full gray-white waveform, so you see exactly where you cut"
-        ],
-        "sr" : [
-          "Dugme „Analiza“ u plejeru, makazama i referenci: RMS, LUFS, True Peak i ostalo, velikim slovima i tek kad ti zatrebaju",
-          "Ko voli brojeve stalno na traci: Podešavanja, Zvuk, „Stalno u plejeru“",
-          "U makazama je talas uvek pun i sivo-beo, da tačno vidiš gde sečeš"
-        ]
-      },
-      "verzija" : "1.3.4"
-    },
-    {
-      "novo" : {
-        "en" : [
-          "The EQ picture in a note uses the colors of the chosen theme, including the ones already saved"
-        ],
-        "sr" : [
-          "Slika EQ-a u belešci ima boje izabrane teme, i one koje su već sačuvane"
-        ]
-      },
-      "verzija" : "1.3.3"
     }
   ],
-  "verzija" : "1.3.15"
+  "verzija" : "1.4.1"
 }
